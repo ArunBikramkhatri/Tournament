@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "566795180512",
+    "project_id": "teslatech-tournament",
+    "storage_bucket": "teslatech-tournament.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:566795180512:android:4605ed8194f8be7e673385",
+        "android_client_info": {
+          "package_name": "io.teslatech.tournament"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuX2AMsgq9aoFZ_jxF5QHf1Wm68SFZLTY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
